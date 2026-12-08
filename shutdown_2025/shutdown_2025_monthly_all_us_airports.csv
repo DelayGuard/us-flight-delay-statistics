@@ -1,0 +1,9 @@
+year,month,month_name,scheduled_flights,cancelled,cancel_rate_pct,flights_with_arrival_status,flights_arrived_15_plus_late,delay_rate_pct,airports_basis
+2024,9,September,582622,3499,0.60,578262,89678,15.51,all origin airports in the BTS file
+2024,10,October,615497,6284,1.02,608514,80343,13.20,all origin airports in the BTS file
+2024,11,November,575404,2629,0.46,571933,83900,14.67,all origin airports in the BTS file
+2024,12,December,590581,4151,0.70,584832,123721,21.15,all origin airports in the BTS file
+2025,9,September,562439,2886,0.51,558328,92859,16.63,all origin airports in the BTS file
+2025,10,October,605844,3204,0.53,601570,122251,20.32,all origin airports in the BTS file
+2025,11,November,570550,14195,2.49,555296,114170,20.56,all origin airports in the BTS file
+2025,12,December,582304,9001,1.55,571924,153113,26.77,all origin airports in the BTS file

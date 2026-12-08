@@ -1,0 +1,13 @@
+departure_band,scheduled_departure_from_local,scheduled_departure_to_local,flights_with_arrival_status,flights_arrived_15_plus_late,delay_rate_pct,window,airports_basis
+Before 6 AM,00:00,05:59,639255,62826,9.83,January 2023 to December 2025,all origin airports in the BTS file
+6 AM to 8 AM,06:00,07:59,2893945,324183,11.20,January 2023 to December 2025,all origin airports in the BTS file
+8 AM to 10 AM,08:00,09:59,2564439,376562,14.68,January 2023 to December 2025,all origin airports in the BTS file
+10 AM to noon,10:00,11:59,2568860,446406,17.38,January 2023 to December 2025,all origin airports in the BTS file
+Noon to 2 PM,12:00,13:59,2453530,508824,20.74,January 2023 to December 2025,all origin airports in the BTS file
+2 PM to 4 PM,14:00,15:59,2360574,588803,24.94,January 2023 to December 2025,all origin airports in the BTS file
+4 PM to 6 PM,16:00,17:59,2457498,694794,28.27,January 2023 to December 2025,all origin airports in the BTS file
+6 PM to 8 PM,18:00,19:59,2365720,712692,30.13,January 2023 to December 2025,all origin airports in the BTS file
+After 8 PM,20:00,23:59,2284313,656213,28.73,January 2023 to December 2025,all origin airports in the BTS file
+Before 8 AM (summary),00:00,07:59,3533200,387009,10.95,January 2023 to December 2025,all origin airports in the BTS file
+After 8 PM (summary),20:00,23:59,2284313,656213,28.73,January 2023 to December 2025,all origin airports in the BTS file
+All flights (summary),00:00,23:59,20588134,4371303,21.23,January 2023 to December 2025,all origin airports in the BTS file

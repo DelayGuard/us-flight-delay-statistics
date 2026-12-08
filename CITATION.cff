@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US flight delay and cancellation statistics, 2023-2025 (DelayGuard open data)"
+version: "1.1.0"
+date-released: "2026-12-07"   # set to the real release date when published
+doi: "10.5281/zenodo.24445333"
+license: CC-BY-4.0
+url: "https://www.delayguard.ai/data"
+repository-code: "https://github.com/DelayGuard/us-flight-delay-statistics"
+abstract: >-
+  Aggregated US domestic flight delay and cancellation statistics from the US Bureau of Transportation
+  Statistics (BTS) On-Time Performance data, January 2023 to December 2025: time of day, the 2025 government
+  shutdown, airports, airlines, Thanksgiving week and winter cancellations. Observed history only; no forecasts.
+keywords: ["flight delays", "flight cancellations", "aviation", "BTS", "on-time performance", "US domestic flights", "Bureau of Transportation Statistics", "open data", "government shutdown", "time of day"]
+authors:
+  - family-names: "van Arnhem"
+    given-names: "Matt"
+    affiliation: "DelayGuard"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # PLACEHOLDER: Matt has no ORCID yet; add the real one when he has it
+references:
+  - type: dataset
+    title: "On-Time Reporting Carrier On-Time Performance"
+    authors:
+      - name: "US Bureau of Transportation Statistics"
+    url: "https://www.transtats.bts.gov/ontime/"

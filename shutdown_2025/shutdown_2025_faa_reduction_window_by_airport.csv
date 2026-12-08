@@ -1,0 +1,40 @@
+airport_code,airport,in_faa_7_nov_2025_reduction_order,scheduled_7_16nov_2025,cancelled_7_16nov_2025,cancel_rate_pct_7_16nov_2025,flights_arrival_status_7_16nov_2025,late_7_16nov_2025,delay_rate_pct_7_16nov_2025,scheduled_7_16nov_2024,cancelled_7_16nov_2024,cancel_rate_pct_7_16nov_2024,flights_arrival_status_7_16nov_2024,late_7_16nov_2024,delay_rate_pct_7_16nov_2024,cancel_change_points,delay_change_points
+EWR,Newark Liberty International Airport,yes,3452,373,10.81,3070,881,28.70,3589,26,0.72,3560,957,26.88,10.09,1.82
+LGA,LaGuardia Airport,yes,3864,359,9.29,3500,1399,39.97,4526,7,0.15,4516,467,10.34,9.14,29.63
+ORD,Chicago O'Hare International Airport,yes,9681,738,7.62,8924,2437,27.31,7539,11,0.15,7525,986,13.10,7.47,14.21
+MDW,Midway (MDW),yes,1841,143,7.77,1698,360,21.20,1946,7,0.36,1937,160,8.26,7.41,12.94
+DCA,Reagan National (DCA),yes,3883,274,7.06,3596,1078,29.98,3922,6,0.15,3912,429,10.97,6.91,19.01
+JFK,John F. Kennedy International Airport,yes,2870,187,6.52,2677,850,31.75,3381,1,0.03,3374,255,7.56,6.49,24.19
+SAN,San Diego (SAN),yes,2798,192,6.86,2596,653,25.15,2637,10,0.38,2626,393,14.97,6.48,10.18
+ATL,Hartsfield-Jackson Atlanta International Airport,yes,8820,576,6.53,8234,1828,22.20,9240,8,0.09,9223,1102,11.95,6.44,10.25
+BOS,Boston Logan International Airport,yes,3793,245,6.46,3538,931,26.31,3845,3,0.08,3839,339,8.83,6.38,17.48
+CVG,Cincinnati (CVG),yes,911,52,5.71,858,165,19.23,1077,2,0.19,1075,121,11.26,5.52,7.97
+FLL,Fort Lauderdale-Hollywood International Airport,yes,2513,140,5.57,2368,609,25.72,2350,3,0.13,2346,227,9.68,5.44,16.04
+DTW,Detroit Metropolitan Wayne County Airport,yes,3348,184,5.50,3161,761,24.07,3658,5,0.14,3652,273,7.48,5.36,16.59
+OAK,Oakland (OAK),yes,863,45,5.21,817,142,17.38,1045,2,0.19,1042,109,10.46,5.02,6.92
+HOU,Hobby (HOU),yes,1523,80,5.25,1442,280,19.42,1499,4,0.27,1495,186,12.44,4.98,6.98
+PHX,Phoenix Sky Harbor International Airport,yes,5586,297,5.32,5276,1141,21.63,5629,19,0.34,5606,666,11.88,4.98,9.75
+MIA,Miami International Airport,yes,3125,154,4.93,2965,771,26.00,3013,5,0.17,3005,372,12.38,4.76,13.62
+MSP,Minneapolis-Saint Paul International Airport,yes,2998,143,4.77,2851,425,14.91,3385,3,0.09,3377,261,7.73,4.68,7.18
+PHL,Philadelphia International Airport,yes,2506,117,4.67,2386,576,24.14,2499,7,0.28,2489,241,9.68,4.39,14.46
+BWI,BWI,yes,2555,116,4.54,2436,462,18.97,2569,4,0.16,2564,271,10.57,4.38,8.40
+ONT,Ontario (ONT),yes,738,35,4.74,702,139,19.80,756,4,0.53,752,83,11.04,4.21,8.76
+SLC,Salt Lake City International Airport,yes,3125,142,4.54,2974,357,12.00,2930,10,0.34,2915,329,11.29,4.20,0.71
+MCO,Orlando International Airport,yes,4426,199,4.50,4218,1153,27.34,4204,14,0.33,4184,509,12.17,4.17,15.17
+SFO,San Francisco International Airport,yes,4013,177,4.41,3826,936,24.46,4053,10,0.25,4042,638,15.78,4.16,8.68
+SEA,Seattle-Tacoma International Airport,yes,4189,179,4.27,4005,668,16.68,4150,10,0.24,4137,540,13.05,4.03,3.63
+LAX,Los Angeles International Airport,yes,5122,218,4.26,4897,1026,20.95,5227,13,0.25,5206,577,11.08,4.01,9.87
+LAS,Harry Reid International Airport,yes,4957,205,4.14,4748,1060,22.33,5326,21,0.39,5300,738,13.92,3.75,8.41
+SMF,Sacramento (SMF),no,1581,62,3.92,1519,271,17.84,1557,5,0.32,1550,208,13.42,3.60,4.42
+IAD,Dulles (IAD),yes,1529,57,3.73,1469,323,21.99,1562,4,0.26,1557,185,11.88,3.47,10.11
+BUR,Burbank (BUR),no,878,37,4.21,837,130,15.53,921,9,0.98,911,135,14.82,3.23,0.71
+CLT,Charlotte Douglas International Airport,yes,5008,165,3.29,4831,983,20.35,5895,4,0.07,5889,924,15.69,3.22,4.66
+DAL,Love Field (DAL),yes,1916,85,4.44,1829,336,18.37,1977,26,1.32,1948,280,14.37,3.12,4.00
+SJC,San Jose (SJC),no,1218,33,2.71,1185,209,17.64,1410,7,0.50,1403,169,12.05,2.21,5.59
+STL,St. Louis (STL),no,1707,39,2.28,1666,307,18.43,1729,3,0.17,1726,178,10.31,2.11,8.12
+SNA,John Wayne (SNA),no,1257,32,2.55,1225,248,20.24,1205,6,0.50,1198,157,13.11,2.05,7.13
+IAH,George Bush Intercontinental Airport,yes,3336,71,2.13,3262,751,23.02,3204,5,0.16,3196,459,14.36,1.97,8.66
+DFW,Dallas/Fort Worth International Airport,yes,8269,311,3.76,7950,1597,20.09,8480,172,2.03,8289,1372,16.55,1.73,3.54
+AUS,Austin (AUS),no,2451,48,1.96,2400,581,24.21,2275,10,0.44,2261,342,15.13,1.52,9.08
+SAT,San Antonio (SAT),no,1153,20,1.73,1130,165,14.60,1103,6,0.54,1097,114,10.39,1.19,4.21
+DEN,Denver International Airport,yes,8416,316,3.75,8090,1119,13.83,8463,294,3.47,8154,2052,25.17,0.28,-11.34

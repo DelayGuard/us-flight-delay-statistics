@@ -1,0 +1,25 @@
+year,flight_date,weekday,days_from_thanksgiving,scheduled_flights,cancelled,cancel_rate_pct,flights_with_arrival_status,delay_rate_pct,airports_basis
+2023,2023-11-20,Monday,-3,19580,33,0.17,19514,16.69,all origin airports in the BTS file
+2023,2023-11-21,Tuesday,-2,19743,52,0.26,19671,20.40,all origin airports in the BTS file
+2023,2023-11-22,Wednesday,-1,20080,10,0.05,20038,13.80,all origin airports in the BTS file
+2023,2023-11-23,Thursday,0,11417,2,0.02,11412,4.68,all origin airports in the BTS file
+2023,2023-11-24,Friday,1,17066,10,0.06,17047,11.41,all origin airports in the BTS file
+2023,2023-11-25,Saturday,2,19358,34,0.18,19303,16.14,all origin airports in the BTS file
+2023,2023-11-26,Sunday,3,20578,24,0.12,20511,28.89,all origin airports in the BTS file
+2023,2023-11-27,Monday,4,20301,18,0.09,20269,18.60,all origin airports in the BTS file
+2024,2024-11-25,Monday,-3,21003,41,0.20,20948,14.16,all origin airports in the BTS file
+2024,2024-11-26,Tuesday,-2,21186,55,0.26,21105,15.45,all origin airports in the BTS file
+2024,2024-11-27,Wednesday,-1,21285,19,0.09,21239,16.17,all origin airports in the BTS file
+2024,2024-11-28,Thursday,0,11212,0,0.00,11201,8.45,all origin airports in the BTS file
+2024,2024-11-29,Friday,1,17668,3,0.02,17656,13.32,all origin airports in the BTS file
+2024,2024-11-30,Saturday,2,20580,14,0.07,20551,22.14,all origin airports in the BTS file
+2024,2024-12-01,Sunday,3,21764,51,0.23,21690,22.93,all origin airports in the BTS file
+2024,2024-12-02,Monday,4,21342,81,0.38,21234,21.81,all origin airports in the BTS file
+2025,2025-11-24,Monday,-3,20177,213,1.06,19895,21.82,all origin airports in the BTS file
+2025,2025-11-25,Tuesday,-2,20739,46,0.22,20626,17.92,all origin airports in the BTS file
+2025,2025-11-26,Wednesday,-1,20783,62,0.30,20683,22.07,all origin airports in the BTS file
+2025,2025-11-27,Thursday,0,11001,16,0.15,10973,7.45,all origin airports in the BTS file
+2025,2025-11-28,Friday,1,18380,63,0.34,18294,15.56,all origin airports in the BTS file
+2025,2025-11-29,Saturday,2,20216,1693,8.37,18454,33.06,all origin airports in the BTS file
+2025,2025-11-30,Sunday,3,21576,831,3.85,20700,46.89,all origin airports in the BTS file
+2025,2025-12-01,Monday,4,21089,476,2.26,20576,34.60,all origin airports in the BTS file

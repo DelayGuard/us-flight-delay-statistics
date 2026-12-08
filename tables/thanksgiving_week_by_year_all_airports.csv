@@ -1,0 +1,4 @@
+year,thanksgiving_date,scheduled_flights,cancelled,cancel_rate_pct,flights_with_arrival_status,delay_rate_pct,airports_basis
+2023,2023-11-23,148123,183,0.12,147765,17.14,all origin airports in the BTS file
+2024,2024-11-28,156040,264,0.17,155624,17.42,all origin airports in the BTS file
+2025,2025-11-27,153961,3400,2.21,150201,26.09,all origin airports in the BTS file

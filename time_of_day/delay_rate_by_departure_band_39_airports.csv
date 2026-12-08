@@ -1,0 +1,13 @@
+departure_band,scheduled_departure_from_local,scheduled_departure_to_local,flights_all_cells,late_all_cells,delay_rate_pct_all_cells,flights_after_100_flight_floor,late_after_100_flight_floor,delay_rate_pct_after_100_flight_floor,window,airports_basis
+Before 6 AM,00:00,05:59,289513,26755,9.24,289271,26687,9.23,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+6 AM to 8 AM,06:00,07:59,1675637,185489,11.07,1675637,185489,11.07,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+8 AM to 10 AM,08:00,09:59,2011211,303217,15.08,2011211,303217,15.08,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+10 AM to noon,10:00,11:59,1790577,327141,18.27,1790577,327141,18.27,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+Noon to 2 PM,12:00,13:59,1613046,343210,21.28,1613046,343210,21.28,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+2 PM to 4 PM,14:00,15:59,1600935,410692,25.65,1600935,410692,25.65,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+4 PM to 6 PM,16:00,17:59,1651875,477824,28.93,1651875,477824,28.93,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+6 PM to 8 PM,18:00,19:59,1701849,526591,30.94,1701849,526591,30.94,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+After 8 PM,20:00,23:59,1988704,575886,28.96,1988290,575755,28.96,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+Before 8 AM (summary),00:00,07:59,1965150,212244,10.80,1964908,212176,10.80,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+After 8 PM (summary),20:00,23:59,1988704,575886,28.96,1988290,575755,28.96,January 2023 to December 2025,the 39 DelayGuard airports (by origin)
+All flights (summary),00:00,23:59,14323347,3176805,22.18,14322691,3176606,22.18,January 2023 to December 2025,the 39 DelayGuard airports (by origin)

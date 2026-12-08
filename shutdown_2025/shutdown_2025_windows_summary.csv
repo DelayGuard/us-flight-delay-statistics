@@ -1,0 +1,11 @@
+basis,window_id,from_date,to_date,scheduled_flights,cancelled,cancel_rate_pct,flights_with_arrival_status,flights_arrived_15_plus_late,delay_rate_pct,airports_basis
+39_airports,lapse,2025-10-01,2025-11-12,575183,8385,1.46,565793,125586,22.20,the 39 DelayGuard airports (by origin)
+39_airports,same_dates_2024,2024-10-01,2024-11-12,586274,4658,0.79,580770,82354,14.18,the 39 DelayGuard airports (by origin)
+39_airports,pre_shutdown,2025-09-03,2025-09-30,365207,2003,0.55,362401,63730,17.59,the 39 DelayGuard airports (by origin)
+39_airports,reduction,2025-11-07,2025-11-16,132219,6846,5.18,125156,28108,22.46,the 39 DelayGuard airports (by origin)
+39_airports,reduction_2024,2024-11-07,2024-11-16,133776,766,0.57,132878,17804,13.40,the 39 DelayGuard airports (by origin)
+all_origins,lapse,2025-10-01,2025-11-12,830095,11781,1.42,816867,173251,21.21,all origin airports in the BTS file
+all_origins,same_dates_2024,2024-10-01,2024-11-12,840872,8048,0.96,831671,112989,13.59,all origin airports in the BTS file
+all_origins,pre_shutdown,2025-09-03,2025-09-30,524813,2765,0.53,520898,86883,16.68,all origin airports in the BTS file
+all_origins,reduction,2025-11-07,2025-11-16,190658,9636,5.05,180717,39127,21.65,all origin airports in the BTS file
+all_origins,reduction_2024,2024-11-07,2024-11-16,191625,1178,0.61,190264,25003,13.14,all origin airports in the BTS file

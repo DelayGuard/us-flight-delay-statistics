@@ -1,0 +1,25 @@
+scheduled_hour_local,hour_label,flights_with_arrival_status,flights_arrived_15_plus_late,delay_rate_pct,window,airports_basis
+0,12 AM,33941,6523,19.22,January 2023 to December 2025,all origin airports in the BTS file
+1,1 AM,11163,2438,21.84,January 2023 to December 2025,all origin airports in the BTS file
+2,2 AM,4498,972,21.61,January 2023 to December 2025,all origin airports in the BTS file
+3,3 AM,2482,520,20.95,January 2023 to December 2025,all origin airports in the BTS file
+4,4 AM,1240,238,19.19,January 2023 to December 2025,all origin airports in the BTS file
+5,5 AM,585931,52135,8.90,January 2023 to December 2025,all origin airports in the BTS file
+6,6 AM,1447639,143268,9.90,January 2023 to December 2025,all origin airports in the BTS file
+7,7 AM,1446306,180915,12.51,January 2023 to December 2025,all origin airports in the BTS file
+8,8 AM,1404705,197425,14.05,January 2023 to December 2025,all origin airports in the BTS file
+9,9 AM,1159734,179137,15.45,January 2023 to December 2025,all origin airports in the BTS file
+10,10 AM,1284214,212568,16.55,January 2023 to December 2025,all origin airports in the BTS file
+11,11 AM,1284646,233838,18.20,January 2023 to December 2025,all origin airports in the BTS file
+12,12 PM,1222427,240979,19.71,January 2023 to December 2025,all origin airports in the BTS file
+13,1 PM,1231103,267845,21.76,January 2023 to December 2025,all origin airports in the BTS file
+14,2 PM,1178650,283803,24.08,January 2023 to December 2025,all origin airports in the BTS file
+15,3 PM,1181924,305000,25.81,January 2023 to December 2025,all origin airports in the BTS file
+16,4 PM,1179032,326468,27.69,January 2023 to December 2025,all origin airports in the BTS file
+17,5 PM,1278466,368326,28.81,January 2023 to December 2025,all origin airports in the BTS file
+18,6 PM,1246169,370804,29.76,January 2023 to December 2025,all origin airports in the BTS file
+19,7 PM,1119551,341888,30.54,January 2023 to December 2025,all origin airports in the BTS file
+20,8 PM,920768,282395,30.67,January 2023 to December 2025,all origin airports in the BTS file
+21,9 PM,695397,198329,28.52,January 2023 to December 2025,all origin airports in the BTS file
+22,10 PM,493214,137533,27.89,January 2023 to December 2025,all origin airports in the BTS file
+23,11 PM,174934,37956,21.70,January 2023 to December 2025,all origin airports in the BTS file
